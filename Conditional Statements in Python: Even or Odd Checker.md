@@ -12,11 +12,13 @@ To write a Python program to check whether the given number is **even** or **odd
 4. End the program.
 
 ## 🧾 Program
+```
 a=int(input("Enter a number:"))
 if a%2==0:
    print("EVEN")
 else:
    print("ODD")
+   ```
 
 ## Output
 <img width="337" height="196" alt="image" src="https://github.com/user-attachments/assets/a02a66be-b5a3-447d-882a-e0bcea8963c2" />
